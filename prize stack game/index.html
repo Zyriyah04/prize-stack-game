@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prize Stack Game</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>⭐ Prize Stack Game</h1>
+    <input type="text" id="stackInput" placeholder="Enter a prize" />
+    <button onclick="pushPrize()">Add Prize</button>
+    <button onclick="popPrize()">Remove Top Prize</button>
+    <button onclick="peekPrize()">Peek Top Prize</button>
+    <p id="topPrize"></p>
+    <div id="stackDisplay"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
